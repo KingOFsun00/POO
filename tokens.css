@@ -58,13 +58,14 @@
 
 /* Accent hue system: set --accent-h and the rest derive */
 :root{
-  --accent-h: 265;
+  --accent-h: 265; /* violet default */
   --accent-s: 90%;
   --accent-l: 66%;
   --color-accent: hsl(var(--accent-h) var(--accent-s) var(--accent-l));
   --color-accent-contrast: hsl(0 0% 100%);
 }
 
+:root[data-accent="violet"] { --accent-h: 265; }
 :root[data-accent="teal"] { --accent-h: 195; }
 :root[data-accent="pink"] { --accent-h: 330; }
 :root[data-accent="lime"] { --accent-h: 95; }
