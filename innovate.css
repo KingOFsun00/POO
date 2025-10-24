@@ -149,6 +149,16 @@
       conic-gradient(from 120deg, color-mix(in oklab, var(--color-accent-2) 10%, transparent), transparent);
     opacity:.7;
   }
+
+  /* Table */
+  .table{ width:100%; border-collapse: collapse }
+  .table th, .table td{
+    padding: var(--space-2) var(--space-3);
+    border-bottom: var(--border);
+    text-align: left;
+  }
+  .table th{ color: var(--color-subtle) }
+  .table tr:hover td{ background: color-mix(in oklab, var(--color-surface) 92%, transparent) }
 }
 
 /* -------------------- UTILITIES -------------------- */
