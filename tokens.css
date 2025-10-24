@@ -1,0 +1,72 @@
+:root{
+  /* Color tokens */
+  --color-bg: hsl(240 10% 6%);
+  --color-surface: hsl(240 8% 10%);
+  --color-muted: hsl(240 4% 18%);
+  --color-text: hsl(0 0% 98%);
+  --color-subtle: hsl(240 5% 64%);
+  --color-accent: hsl(265 90% 66%);
+  --color-accent-2: hsl(195 90% 60%);
+  --color-positive: hsl(152 70% 45%);
+  --color-warning: hsl(45 90% 55%);
+  --color-danger: hsl(0 75% 55%);
+
+  /* Elevation and radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-max: 999px;
+
+  /* Shadow system (ambient + key) */
+  --shadow-1: 0 1px 2px hsl(240 8% 2% / 0.7), 0 1px 1px hsl(0 0% 0% / 0.6);
+  --shadow-2: 0 6px 14px hsl(240 8% 3% / 0.6), 0 2px 4px hsl(0 0% 0% / 0.5);
+  --shadow-3: 0 18px 40px hsl(240 8% 3% / 0.55), 0 6px 16px hsl(0 0% 0% / 0.45);
+
+  /* Fluid type scale */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  --text-xs: clamp(0.75rem, 0.71rem + 0.18vw, 0.82rem);
+  --text-sm: clamp(0.88rem, 0.82rem + 0.25vw, 0.98rem);
+  --text-md: clamp(1rem, 0.92rem + 0.35vw, 1.2rem);
+  --text-lg: clamp(1.25rem, 1.1rem + 0.6vw, 1.6rem);
+  --text-xl: clamp(1.56rem, 1.31rem + 1.1vw, 2.25rem);
+  --text-2xl: clamp(2rem, 1.5rem + 2vw, 3rem);
+
+  /* Fluid spacing */
+  --space-1: clamp(4px, 0.25vw, 8px);
+  --space-2: clamp(8px, 0.5vw, 12px);
+  --space-3: clamp(12px, 0.75vw, 16px);
+  --space-4: clamp(16px, 1vw, 24px);
+  --space-5: clamp(24px, 1.5vw, 36px);
+  --space-6: clamp(32px, 2vw, 48px);
+
+  /* Border, outlines */
+  --border: 1px solid color-mix(in oklab, var(--color-muted) 72%, transparent);
+  --focus-ring: 0 0 0 3px color-mix(in oklab, var(--color-accent) 30%, transparent);
+}
+
+/* Light theme */
+:root[data-theme="light"]{
+  --color-bg: hsl(0 0% 99%);
+  --color-surface: hsl(0 0% 100%);
+  --color-muted: hsl(240 5% 92%);
+  --color-text: hsl(240 10% 6%);
+  --color-subtle: hsl(240 6% 42%);
+  --shadow-1: 0 1px 2px hsl(240 8% 60% / 0.25), 0 1px 1px hsl(0 0% 0% / 0.04);
+  --shadow-2: 0 6px 14px hsl(240 8% 60% / 0.25), 0 2px 4px hsl(0 0% 0% / 0.06);
+  --shadow-3: 0 18px 40px hsl(240 8% 60% / 0.25), 0 6px 16px hsl(0 0% 0% / 0.08);
+}
+
+/* Accent hue system: set --accent-h and the rest derive */
+:root{
+  --accent-h: 265; /* violet default */
+  --accent-s: 90%;
+  --accent-l: 66%;
+  --color-accent: hsl(var(--accent-h) var(--accent-s) var(--accent-l));
+  --color-accent-contrast: hsl(0 0% 100%);
+}
+
+:root[data-accent="violet"] { --accent-h: 265; }
+:root[data-accent="teal"] { --accent-h: 195; }
+:root[data-accent="pink"] { --accent-h: 330; }
+:root[data-accent="lime"] { --accent-h: 95; }
+:root[data-accent="amber"] { --accent-h: 45; }
