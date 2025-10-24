@@ -1,6 +1,8 @@
 public class Main {
-    public static void main(String[] args) {
+    public static void main(String[] args) throws Exception {
         SistemaCadastro sistema = new SistemaCadastro();
-        sistema.executar();
+        Server server = new Server(sistema);
+        server.start(8080);
+        System.out.println("Server running on http://localhost:8080");
     }
 }
