@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-accent="violet">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Innovative CSS Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./tokens.css">
+  <link rel="stylesheet" href="./innovate.css">
+  <style>
+    :root{ --font-sans: Inter, var(--font-sans) }
+  </style>
+</head>
+<body>
+  <header class="nav container">
+    <div class="row gap-2">
+      <img alt="logo" src="./assets/logo.svg" width="28" height="28" />
+      <div>
+        <strong>Nova UI</strong>
+        <div class="badge">Experimental CSS System</div>
+      </div>
+    </div>
+    <div class="right">
+      <label class="switch" aria-label="Toggle theme">
+        <input type="checkbox" id="themeToggle" />
+        <span class="switch__thumb"></span>
+      </label>
+      <select id="accentSelect" class="input" style="width:auto">
+        <option value="violet" selected>Violet</option>
+        <option value="teal">Teal</option>
+        <option value="pink">Pink</option>
+        <option value="lime">Lime</option>
+        <option value="amber">Amber</option>
+      </select>
+      <a class="button" href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero card p-4 kaleido">
+      <div class="card-bleed p-4">
+        <h1>Craft striking interfaces, faster.</h1>
+        <p class="mt-3">A future-facing design token and component layer with fluid, ambient aesthetics.</p>
+        <div class="row gap-2 mt-3">
+          <button class="button">Get Started</button>
+          <button class="button secondary">Live Preview</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid pt-6">
+      <article class="card p-3 stack">
+        <h3>Glass Surfaces</h3>
+        <p class="muted">Subtle blur, elevated shadows, and color-mixed backgrounds.</p>
+        <div class="glass rounded border p-3">This is a glass panel.</div>
+      </article>
+
+      <article class="card p-3 stack">
+        <h3>Buttons</h3>
+        <p class="muted">Primary and secondary with dynamic gradients.</p>
+        <div class="row gap-2">
+          <button class="button">Primary</button>
+          <button class="button secondary">Secondary</button>
+        </div>
+      </article>
+
+      <article class="card p-3 stack">
+        <h3>Forms</h3>
+        <p class="muted">Accessible focus rings and calm surfaces.</p>
+        <input class="input" placeholder="Type something..." />
+      </article>
+    </section>
+  </main>
+
+  <script src="./theme.js" defer></script>
+</body>
+</html>
